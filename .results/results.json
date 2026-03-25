@@ -1,0 +1,88 @@
+{
+  "test_case_results": [
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_1",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of an HTML heading element with \"Registration\" as text content",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_2",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of an HTML input element with label text as \"FIRST NAME\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_3",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of an HTML input element with label text as \"LAST NAME\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_4",
+      "evaluation_result": "CORRECT",
+      "title": "When a non-empty first name is provided and the submit button is clicked with empty last name then the page should consist of an HTML paragraph element with \"Required\" as text content",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_5",
+      "evaluation_result": "CORRECT",
+      "title": "When the submit button is clicked with empty fields then the error message \"Required\" should be displayed for both the input fields",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_6",
+      "evaluation_result": "CORRECT",
+      "title": "When a non-empty last name is provided and the submit button is clicked with empty first name then the error message \"Required\" should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_7",
+      "evaluation_result": "CORRECT",
+      "title": "On successful submission, an HTML paragraph element with \"Submitted Successfully\" as text content should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_8",
+      "evaluation_result": "CORRECT",
+      "title": "On successful submission, an HTML image element with the given image URL and alt text as \"success\" should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_9",
+      "evaluation_result": "CORRECT",
+      "title": "When \"Submit Another Response\" button is clicked then the registration form should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_10",
+      "evaluation_result": "CORRECT",
+      "title": "When the empty first name field is blurred then the error message \"Required\" should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_11",
+      "evaluation_result": "CORRECT",
+      "title": "When the empty last name field is blurred then the error message \"Required\" should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_12",
+      "evaluation_result": "CORRECT",
+      "title": "When both the first and last name fields are empty and blurred then the error message \"Required\" should be displayed for both fields",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_13",
+      "evaluation_result": "CORRECT",
+      "title": "When a non-empty first name is provided and blurred then the error message should not be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHGP8D_TEST_14",
+      "evaluation_result": "CORRECT",
+      "title": "When both the first and last names are provided and blurred then the error message should not be displayed for both fields",
+      "errorMessages": []
+    }
+  ]
+}
